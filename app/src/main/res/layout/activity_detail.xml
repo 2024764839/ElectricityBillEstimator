@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bill Details"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="15dp"/>
+
+        <EditText
+            android:id="@+id/edtMonth"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Month"
+            android:importantForAutofill="yes" />
+
+        <EditText
+            android:id="@+id/edtUnit"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Unit Used"
+            android:inputType="number"
+            android:importantForAutofill="yes"/>
+
+        <EditText
+            android:id="@+id/edtRebate"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Rebate (%)"
+            android:inputType="number"
+            android:importantForAutofill="yes"/>
+
+        <EditText
+            android:id="@+id/edtTotal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Total Charges"
+            android:inputType="numberDecimal"
+            android:importantForAutofill="yes"/>
+
+        <EditText
+            android:id="@+id/edtFinal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Final Cost"
+            android:inputType="numberDecimal"
+            android:importantForAutofill="yes"/>
+
+        <Button
+            android:id="@+id/btnUpdate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete"/>
+
+    </LinearLayout>
+
+</ScrollView>

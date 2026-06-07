@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.ElectricityBillEstimator"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Maroon Theme -->
+        <item name="colorPrimary">#800000</item>
+        <item name="colorPrimaryContainer">#A52A2A</item>
+
+        <item name="colorSecondary">#B22222</item>
+        <item name="colorSecondaryContainer">#CD5C5C</item>
+
+    </style>
+
+    <style name="Theme.ElectricityBillEstimator"
+        parent="Base.Theme.ElectricityBillEstimator" />
+
+</resources>
